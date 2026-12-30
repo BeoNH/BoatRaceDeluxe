@@ -24,6 +24,7 @@ Design 800×450 (fitWidth+fitHeight = SHOW_ALL, letterbox 16:9). Pipeline: skill
 - State tĩnh (Pool, registry, Input) có một owner rõ ràng: `destroy()` trễ cuối frame nên `onDestroy` màn cũ chạy sau `onLoad` màn mới.
 - Không chỉnh engine toàn cục bằng code (`macro`, `dynamicAtlasManager`).
 - Không sửa `.meta`, `library/`, `temp/`. Scene chỉ sửa qua MCP.
+- `.scene`, `.prefab`, `.meta` rất dài: chỉ grep hoặc đọc theo khoảng dòng, không đọc cả file.
 - Prefab mới: `sh .claude/tools/bake/bake.sh <spec.js>` (xem README bake). Rebake đổi uuid; prefab đã wire thì sửa qua editor/MCP.
 
 ## Công cụ

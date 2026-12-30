@@ -15,9 +15,6 @@
       "Read(./build/**)",
       "Read(./native/**)",
       "Read(./profiles/**)",
-      "Read(./**/*.meta)",
-      "Read(./**/*.prefab)",
-      "Read(./**/*.scene)",
       "Read(./**/*.anim)"
     ]
   },
